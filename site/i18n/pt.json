@@ -186,5 +186,9 @@
   "howto.s2.b": "Passe qualquer iterável ou iterador como primeiro argumento. Nada roda até você consumir o resultado.",
   "howto.s3.t": "Ou adicione os métodos",
   "howto.s3.b": "Aplicações que preferem encadear métodos podem chamar <code>install()</code> uma vez na inicialização. Ele só adiciona o que falta no motor.",
-  "breadcrumb.home": "itermoth"
+  "breadcrumb.home": "itermoth",
+  "hero.gate.hint": "Toque numa flor para trocar a callback. O jardim repete a nova cadeia, executada pelo itermoth no seu navegador.",
+  "hero.gate.change": "trocar a callback",
+  "hero.tally.jar": "no pote",
+  "hero.scroll": "Percorra o jardim"
 }

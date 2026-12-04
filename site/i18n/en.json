@@ -189,5 +189,9 @@
   "breadcrumb.home": "itermoth",
   "404.title": "This page flew away",
   "404.body": "The page you were looking for is not here. Moths do that.",
-  "404.back": "Back to itermoth"
+  "404.back": "Back to itermoth",
+  "hero.gate.hint": "Tap a flower to change its callback. The garden replays the new chain, run by itermoth in your browser.",
+  "hero.gate.change": "change the callback",
+  "hero.tally.jar": "in the jar",
+  "hero.scroll": "Walk the garden"
 }

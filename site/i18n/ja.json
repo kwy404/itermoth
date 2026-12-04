@@ -186,5 +186,9 @@
   "howto.s2.b": "任意の iterable やイテレーターを最初の引数に渡します。結果を消費するまで何も実行されません。",
   "howto.s3.t": "メソッドとして追加する",
   "howto.s3.b": "メソッドチェーンを使いたいアプリケーションは、起動時に一度 <code>install()</code> を呼びます。エンジンに足りないものだけを追加します。",
-  "breadcrumb.home": "itermoth"
+  "breadcrumb.home": "itermoth",
+  "hero.gate.hint": "花をタップするとコールバックが変わります。新しいチェーンを、ブラウザ上の itermoth がそのまま実行して再生します。",
+  "hero.gate.change": "コールバックを変更",
+  "hero.tally.jar": "瓶の中",
+  "hero.scroll": "庭を歩く"
 }
