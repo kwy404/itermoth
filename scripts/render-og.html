@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Render docs/og.png</title>
+</head>
+<body>
+<!--
+  Many platforms ignore SVG preview images, so docs/og.png is rendered from
+  docs/og.svg in a browser. Run `npm run serve`, open
+  http://localhost:4173/scripts/render-og.html and save the image as
+  docs/og.png. No dependencies are needed.
+-->
+<p><a id="save" download="og.png">Save og.png</a></p>
+<canvas id="c" width="1200" height="630" style="max-width:100%"></canvas>
+<script type="module">
+const img = new Image();
+img.src = '../docs/og.svg';
+await img.decode();
+const canvas = document.getElementById('c');
+canvas.getContext('2d').drawImage(img, 0, 0, 1200, 630);
+const blob = await new Promise((r) => canvas.toBlob(r, 'image/png'));
+window.ogBlob = blob;
+document.getElementById('save').href = URL.createObjectURL(blob);
+</script>
+</body>
+</html>
