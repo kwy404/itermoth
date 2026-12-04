@@ -1,15 +1,15 @@
-[English](README.md) | **Português** | [Español](README.es.md) | [日本語](README.ja.md)
+[English](../README.md) | **Português** | [Español](README.es.md) | [日本語](README.ja.md)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="itermoth: Iterator helpers hoje, exatamente como a especificação define." src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/banner-dark.svg">
+  <img alt="itermoth: Iterator helpers hoje, exatamente como a especificação define." src="../assets/banner-light.svg" width="100%">
 </picture>
 
 [![npm](https://img.shields.io/npm/v/itermoth.svg)](https://www.npmjs.com/package/itermoth)
 [![CI](https://github.com/kwy404/itermoth/actions/workflows/ci.yml/badge.svg)](https://github.com/kwy404/itermoth/actions/workflows/ci.yml)
 [![min+gzip](https://img.shields.io/badge/min%2Bgzip-2.6%20kB-7c5cff.svg)](#tamanho)
-[![dependências](https://img.shields.io/badge/dependencies-0-3ddc97.svg)](package.json)
-[![licença](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![dependências](https://img.shields.io/badge/dependencies-0-3ddc97.svg)](../package.json)
+[![licença](https://img.shields.io/badge/license-MIT-blue.svg)](../LICENSE)
 
 **itermoth é um polyfill e ponyfill dos iterator helpers do JavaScript, fiel à especificação.** Ele oferece os métodos de `Iterator.prototype` do ES2025 (`map`, `filter`, `take`, `drop`, `flatMap`, `reduce`, `toArray`, `forEach`, `some`, `every`, `find`), além de `Iterator.from` e `Iterator.concat`, como funções avulsas e minúsculas que funcionam com qualquer iterável ou iterador, no Node 18 ou mais recente, Bun, Deno e em qualquer navegador. Quando o motor já tem helpers conformes, eles são usados diretamente; quando não tem, os algoritmos da especificação rodam passo a passo. Zero dependências, 2,6 kB minificado e com gzip.
 
@@ -155,4 +155,4 @@ A página em `docs/` é gerada por `npm run site` a partir de `site/` e está di
 
 ## Licença
 
-[MIT](LICENSE), 2026 Alexandre Kohler.
+[MIT](../LICENSE), 2026 Alexandre Kohler.

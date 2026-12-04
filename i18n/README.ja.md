@@ -1,15 +1,15 @@
-[English](README.md) | [Português](README.pt.md) | [Español](README.es.md) | **日本語**
+[English](../README.md) | [Português](README.pt.md) | [Español](README.es.md) | **日本語**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="itermoth: 仕様どおりのイテレーターヘルパーを、今すぐ。" src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/banner-dark.svg">
+  <img alt="itermoth: 仕様どおりのイテレーターヘルパーを、今すぐ。" src="../assets/banner-light.svg" width="100%">
 </picture>
 
 [![npm](https://img.shields.io/npm/v/itermoth.svg)](https://www.npmjs.com/package/itermoth)
 [![CI](https://github.com/kwy404/itermoth/actions/workflows/ci.yml/badge.svg)](https://github.com/kwy404/itermoth/actions/workflows/ci.yml)
 [![min+gzip](https://img.shields.io/badge/min%2Bgzip-2.6%20kB-7c5cff.svg)](#サイズ)
-[![依存関係](https://img.shields.io/badge/dependencies-0-3ddc97.svg)](package.json)
-[![ライセンス](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![依存関係](https://img.shields.io/badge/dependencies-0-3ddc97.svg)](../package.json)
+[![ライセンス](https://img.shields.io/badge/license-MIT-blue.svg)](../LICENSE)
 
 **itermoth は、JavaScript のイテレーターヘルパーを仕様どおりに実装したポリフィル兼ポニーフィルです。** ES2025 の `Iterator.prototype` のメソッド (`map`、`filter`、`take`、`drop`、`flatMap`、`reduce`、`toArray`、`forEach`、`some`、`every`、`find`) に加えて `Iterator.from` と `Iterator.concat` を、あらゆる iterable やイテレーターに使える小さな単独関数として提供します。Node 18 以降、Bun、Deno、すべてのブラウザーで動きます。エンジンが仕様に適合したヘルパーを持っていればそれをそのまま使い、なければ仕様のアルゴリズムを一歩ずつ実行します。依存関係ゼロ、minify と gzip 後で 2.6 kB です。
 
@@ -155,4 +155,4 @@ ECMA-262 2025 の 27.1 節と、`concat` については Iterator Sequencing プ
 
 ## ライセンス
 
-[MIT](LICENSE)、2026 Alexandre Kohler。
+[MIT](../LICENSE)、2026 Alexandre Kohler。

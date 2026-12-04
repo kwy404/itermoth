@@ -1,15 +1,15 @@
-[English](README.md) | [Português](README.pt.md) | **Español** | [日本語](README.ja.md)
+[English](../README.md) | [Português](README.pt.md) | **Español** | [日本語](README.ja.md)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="itermoth: Iterator helpers hoy, exactamente como los define la especificación." src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/banner-dark.svg">
+  <img alt="itermoth: Iterator helpers hoy, exactamente como los define la especificación." src="../assets/banner-light.svg" width="100%">
 </picture>
 
 [![npm](https://img.shields.io/npm/v/itermoth.svg)](https://www.npmjs.com/package/itermoth)
 [![CI](https://github.com/kwy404/itermoth/actions/workflows/ci.yml/badge.svg)](https://github.com/kwy404/itermoth/actions/workflows/ci.yml)
 [![min+gzip](https://img.shields.io/badge/min%2Bgzip-2.6%20kB-7c5cff.svg)](#tamaño)
-[![dependencias](https://img.shields.io/badge/dependencies-0-3ddc97.svg)](package.json)
-[![licencia](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![dependencias](https://img.shields.io/badge/dependencies-0-3ddc97.svg)](../package.json)
+[![licencia](https://img.shields.io/badge/license-MIT-blue.svg)](../LICENSE)
 
 **itermoth es un polyfill y ponyfill de los iterator helpers de JavaScript, fiel a la especificación.** Ofrece los métodos de `Iterator.prototype` de ES2025 (`map`, `filter`, `take`, `drop`, `flatMap`, `reduce`, `toArray`, `forEach`, `some`, `every`, `find`), además de `Iterator.from` e `Iterator.concat`, como funciones sueltas y diminutas que funcionan con cualquier iterable o iterador, en Node 18 o posterior, Bun, Deno y cualquier navegador. Si el motor ya trae helpers que cumplen la especificación, se usan directamente; si no, los algoritmos de la especificación se ejecutan paso a paso. Cero dependencias, 2,6 kB minificado y con gzip.
 
@@ -155,4 +155,4 @@ La página de `docs/` se genera con `npm run site` a partir de `site/` y está d
 
 ## Licencia
 
-[MIT](LICENSE), 2026 Alexandre Kohler.
+[MIT](../LICENSE), 2026 Alexandre Kohler.
