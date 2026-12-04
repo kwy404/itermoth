@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>This page flew away | itermoth</title>
+<meta name="robots" content="noindex">
+<script>try { var t = String(localStorage.getItem('voodoo:theme') || '').replace(/"/g, ''); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
+<link rel="icon" href="/itermoth/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/monsooncss@0.2.0/dist/monsoon.min.css">
+<style>
+:root { color-scheme: light; --page: #fbfaff; --band: #f3effd; --band-2: #fff6e8; --header: rgba(251,250,255,.78); --card: rgba(255,255,255,.72); --card-solid: #ffffff; --card-border: rgba(70,50,160,.13); --well: #f0ecfb; --fg: #3b3560; --fg-strong: #17132e; --fg-muted: #5f5884; --accent: #6747f0; --accent-2: #d9478f; --ok: #0f9b62; --glow-1: rgba(124,92,255,.42); --glow-2: rgba(255,176,59,.40); --glow-3: rgba(255,110,180,.30); --glow-4: rgba(60,190,255,.30); --beam: rgba(255,200,120,.55); --gridline: rgba(70,50,160,.07); --grain-op: .05; --grain-blend: multiply; --shadow-c: rgba(45,28,120,.28); --code-bg: #ffffff; --code-bar: #f5f2fe; --code-fg: #2a2350; --code-ln: #a49cc8; --code-border: rgba(70,50,160,.14); --tk-k: #c0237d; --tk-s: #a35a00; --tk-n: #0a7aa3; --tk-c: #857eaa; --tk-f: #5a3be0; --tk-t: #0d8a5f; --tk-p: #5a5480; --tk-v: #2a2350; --bar-native: #a9a2c9; --bar-alt: #d8d3ec; --a-wing-1: #7c5cff; --a-wing-2: #b49bff; --a-wing-3: #ff86c0; --a-wing-hi: #f1ecff; --a-wing-edge: #5b3fe0; --a-ink: #2a2156; --a-body-1: #4a3d8f; --a-gold: #f5a524; --a-gold-hi: #ffd77e; --a-blush: #ff7fae; --a-shadow: #3a2f74; --a-line: #c3bae6; --a-muted: #6b6390; --a-fg: #2a2156; }
+@media (prefers-color-scheme: dark) { :root:not(.light):not([data-theme="light"]) { color-scheme: dark; --page: #0b0918; --band: #110e23; --band-2: #160f24; --header: rgba(11,9,24,.72); --card: rgba(30,25,60,.55); --card-solid: #181430; --card-border: rgba(190,170,255,.14); --well: #221c42; --fg: #cfc9ee; --fg-strong: #f6f4ff; --fg-muted: #a69fcb; --accent: #a08aff; --accent-2: #ff7ac6; --ok: #3ddc97; --glow-1: rgba(124,92,255,.55); --glow-2: rgba(255,170,60,.28); --glow-3: rgba(255,90,170,.32); --glow-4: rgba(50,180,255,.30); --beam: rgba(160,138,255,.45); --gridline: rgba(200,190,255,.06); --grain-op: .10; --grain-blend: overlay; --shadow-c: rgba(0,0,0,.6); --code-bg: #0f0c22; --code-bar: #171331; --code-fg: #ebe7ff; --code-ln: #5f578c; --code-border: rgba(190,170,255,.14); --tk-k: #ff8fd2; --tk-s: #ffd479; --tk-n: #8fe3ff; --tk-c: #8d86b5; --tk-f: #b9a5ff; --tk-t: #7ef0c1; --tk-p: #c9c3ec; --tk-v: #f1eeff; --bar-native: #6d6696; --bar-alt: #3a3361; --a-wing-1: #8b6cff; --a-wing-2: #6243f0; --a-wing-3: #ff6fb5; --a-wing-hi: #d9ceff; --a-wing-edge: #c9b8ff; --a-ink: #140f2e; --a-body-1: #3a2f74; --a-gold: #ffc145; --a-gold-hi: #ffe39a; --a-blush: #ff7fae; --a-shadow: #000000; --a-line: #4f4783; --a-muted: #a49cc8; --a-fg: #ece8ff; } }
+:root[data-theme="dark"], :root.dark { color-scheme: dark; --page: #0b0918; --band: #110e23; --band-2: #160f24; --header: rgba(11,9,24,.72); --card: rgba(30,25,60,.55); --card-solid: #181430; --card-border: rgba(190,170,255,.14); --well: #221c42; --fg: #cfc9ee; --fg-strong: #f6f4ff; --fg-muted: #a69fcb; --accent: #a08aff; --accent-2: #ff7ac6; --ok: #3ddc97; --glow-1: rgba(124,92,255,.55); --glow-2: rgba(255,170,60,.28); --glow-3: rgba(255,90,170,.32); --glow-4: rgba(50,180,255,.30); --beam: rgba(160,138,255,.45); --gridline: rgba(200,190,255,.06); --grain-op: .10; --grain-blend: overlay; --shadow-c: rgba(0,0,0,.6); --code-bg: #0f0c22; --code-bar: #171331; --code-fg: #ebe7ff; --code-ln: #5f578c; --code-border: rgba(190,170,255,.14); --tk-k: #ff8fd2; --tk-s: #ffd479; --tk-n: #8fe3ff; --tk-c: #8d86b5; --tk-f: #b9a5ff; --tk-t: #7ef0c1; --tk-p: #c9c3ec; --tk-v: #f1eeff; --bar-native: #6d6696; --bar-alt: #3a3361; --a-wing-1: #8b6cff; --a-wing-2: #6243f0; --a-wing-3: #ff6fb5; --a-wing-hi: #d9ceff; --a-wing-edge: #c9b8ff; --a-ink: #140f2e; --a-body-1: #3a2f74; --a-gold: #ffc145; --a-gold-hi: #ffe39a; --a-blush: #ff7fae; --a-shadow: #000000; --a-line: #4f4783; --a-muted: #a49cc8; --a-fg: #ece8ff; }
+:root { --seed: #7c5cff; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--page); color: var(--fg); font-family: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif; overflow: hidden; }
+.glow { position: fixed; inset: -30%; z-index: -1; background: radial-gradient(circle at 30% 40%, var(--glow-1), transparent 45%), radial-gradient(circle at 70% 60%, var(--glow-2), transparent 45%); filter: blur(60px); }
+main { text-align: center; padding: 32px; max-width: 560px; }
+.art { width: min(380px, 90vw); height: auto; }
+h1 { color: var(--fg-strong); font-size: clamp(2rem, 6vw, 3rem); letter-spacing: -0.03em; margin: 12px 0 8px; }
+p { color: var(--fg-muted); }
+a.home { display: inline-flex; margin-top: 18px; padding: 14px 22px; border-radius: 14px; color: #fff; text-decoration: none; font-weight: 650; background: linear-gradient(135deg, var(--accent), var(--accent-2)); }
+.art-bob { animation: bob 5s ease-in-out infinite; transform-box: fill-box; }
+@keyframes bob { 50% { transform: translateY(-10px) rotate(4deg); } }
+@media (prefers-reduced-motion: reduce) { .art-bob { animation: none; } }
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<main>
+<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="art">
+<defs><linearGradient id="nfw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--a-wing-1)"/><stop offset="1" style="stop-color:var(--a-wing-3)"/></linearGradient></defs>
+<path d="M20 170C80 170 90 90 140 100S170 170 210 140 250 40 300 30" fill="none" style="stroke:var(--a-line)" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+<g transform="translate(244 26) rotate(18)"><g class="art-bob">
+  <path d="M30 30C14 4 -10 -4 -14 10 -16 24 4 36 30 38Z" fill="url(#nfw)"/>
+  <path d="M30 30C46 4 70 -4 74 10 76 24 56 36 30 38Z" fill="url(#nfw)"/>
+  <ellipse cx="30" cy="36" rx="7" ry="20" style="fill:var(--a-ink)"/>
+  <circle cx="30" cy="16" r="8" style="fill:var(--a-ink)"/>
+  <path d="M27 9Q22 -4 12 -8M33 9Q38 -4 48 -8" fill="none" style="stroke:var(--a-gold)" stroke-width="2.2" stroke-linecap="round"/>
+</g></g>
+<text x="20" y="120" font-family="ui-monospace, monospace" font-size="54" font-weight="700" style="fill:var(--a-wing-1)" opacity=".25">404</text>
+<path class="sp" d="M60 32Q61.44 38.56 68 40Q61.44 41.44 60 48Q58.56 41.44 52 40Q58.56 38.56 60 32Z" style="fill:var(--a-gold)"/><path class="sp" d="M180 25Q180.9 29.1 185 30Q180.9 30.9 180 35Q179.1 30.9 175 30Q179.1 29.1 180 25Z" style="fill:var(--a-gold)"/>
+</svg>
+<h1>This page flew away</h1>
+<p>The page you were looking for is not here. Moths do that.</p>
+<a class="home" href="/itermoth/">Back to itermoth</a>
+</main>
+</body>
+</html>
