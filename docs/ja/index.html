@@ -426,6 +426,12 @@ footer.site { padding: 72px 0 40px; color: var(--fg-muted); font-size: .92rem; b
 @keyframes tape { 0% { opacity: .2; transform: scale(.7); } 15%, 85% { opacity: 1; transform: none; } }
 .art-eyes { animation: blink 5s infinite; transform-box: fill-box; transform-origin: center; }
 @keyframes blink { 0%, 46%, 50%, 100% { transform: none; } 48% { transform: scaleY(.1); } }
+
+/* Keep browsers with forced dark modes (Opera GX, Chromium auto dark) from repainting the chosen theme. */
+:root { color-scheme: only light; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: only dark; } }
+:root[data-theme="light"] { color-scheme: only light; }
+:root[data-theme="dark"] { color-scheme: only dark; }
 </style>
 </head>
 <body>
