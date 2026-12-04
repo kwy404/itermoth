@@ -51,7 +51,7 @@ const art = await import(pathToFileURL(root + 'site/art.js').href);
 // (data-theme on <html>) moves every color. --g-* feed the SVG drawings.
 const LIGHT = {
   'color-scheme': 'light',
-  page: '#fff8ee', 'sky-1': '#fff6ea', 'sky-2': '#f1e7ff', 'sky-3': '#ffe9d2', band: 'rgba(241,231,255,.55)', header: 'rgba(255,248,238,.74)', 'foot-bg': '#efe6fb',
+  page: '#fbf7ff', 'sky-1': '#efe6ff', 'sky-2': '#fbeef0', 'sky-3': '#ffe4cc', band: 'rgba(241,231,255,.55)', header: 'rgba(251,247,255,.76)', 'foot-bg': '#efe6fb',
   card: 'rgba(255,253,248,.7)', 'card-solid': '#fffdf8', 'card-border': 'rgba(80,50,140,.15)', well: '#f3ecfb',
   fg: '#3d3358', 'fg-strong': '#22163a', 'fg-muted': '#695e85',
   accent: '#6b4fd8', 'accent-2': '#c77700', ok: '#0f8f74', 'on-lamp': '#2a1600', 'lamp-btn': '#f2a93b', 'lamp-btn-2': '#ffd27a',
