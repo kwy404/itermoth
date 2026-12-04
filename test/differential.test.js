@@ -12,7 +12,27 @@ import { prng, tracked, attempt, drive, Boom } from './helpers.js';
 
 const NP = typeof Iterator === 'function' ? Iterator.prototype : undefined;
 const hasNative = !!NP && typeof NP.map === 'function';
-const skip = hasNative ? false : 'no native iterator helpers in this runtime';
+
+// The spec now closes the receiver when an argument is invalid
+// (tc39/ecma262#3467). Engines shipped before that change, such as Node 22,
+// skip the return() call, so they are no longer a valid oracle.
+const closesOnBadArgument = (() => {
+  if (!hasNative) return false;
+  let closed = false;
+  const it = { next: () => ({ done: true, value: undefined }), return: () => ((closed = true), {}) };
+  try {
+    Reflect.apply(/** @type {any} */ (NP).map, it, [1]);
+  } catch {
+    // TypeError is expected; only the return() call matters here.
+  }
+  return closed;
+})();
+
+const skip = !hasNative
+  ? 'no native iterator helpers in this runtime'
+  : !closesOnBadArgument
+    ? 'native iterator helpers predate the spec change that closes the iterator on a bad argument'
+    : false;
 
 const RETURNS = /** @type {const} */ (['ok', 'ok', 'ok', 'throws', 'primitive', 'missing', 'not-callable']);
 const LIMITS = [0, 1, 2, 3, 5, Infinity, -1, -Infinity, NaN, 2.7, -0.5, '2', '', null, undefined, 1n, Symbol('x')];
