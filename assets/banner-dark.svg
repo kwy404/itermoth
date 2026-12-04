@@ -1,31 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="t">
 <title id="t">itermoth: Iterator helpers today, exactly as the spec defines them.</title>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#0d0a22"/>
-    <stop offset="1" stop-color="#1d1546"/>
-  </linearGradient>
-  <radialGradient id="g1" cx="0.18" cy="0.5" r="0.45">
-    <stop offset="0" stop-color="#7c5cff" stop-opacity="0.45"/>
-    <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="g2" cx="0.9" cy="0.1" r="0.5">
-    <stop offset="0" stop-color="#ffc145" stop-opacity="0.22"/>
-    <stop offset="1" stop-color="#ffc145" stop-opacity="0"/>
-  </radialGradient>
-  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1.2" fill="#ffffff" opacity="0.09"/>
-  </pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07060f"/><stop offset="1" stop-color="#1a0f33"/></linearGradient>
+  <radialGradient id="lg"><stop offset="0" stop-color="#ffc857" stop-opacity="0.55"/><stop offset=".4" stop-color="#ffc857" stop-opacity="0.2"/><stop offset="1" stop-color="#ffc857" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sp"><stop offset="0" stop-color="#7cf5d0" stop-opacity=".5"/><stop offset="1" stop-color="#7cf5d0" stop-opacity="0"/></radialGradient>
+  <radialGradient id="mg"><stop offset="0" stop-color="#b9a3ff" stop-opacity=".45"/><stop offset="1" stop-color="#b9a3ff" stop-opacity="0"/></radialGradient>
 </defs>
 <rect width="1280" height="400" fill="url(#bg)"/>
-<rect width="1280" height="400" fill="url(#dots)"/>
-<rect width="1280" height="400" fill="url(#g1)"/>
-<rect width="1280" height="400" fill="url(#g2)"/>
-<g fill="none" stroke="#7c5cff" stroke-opacity="0.35" stroke-width="1.5">
-  <circle cx="181.76" cy="200" r="114.27839999999999"/>
-  <circle cx="181.76" cy="200" r="143.7696" stroke-dasharray="4 10"/>
+<circle cx="655" cy="148" r="1.1" fill="#fff1c4" opacity="0.65"/><circle cx="1089" cy="151" r="0.4" fill="#fff1c4" opacity="0.62"/><circle cx="778" cy="126" r="0.9" fill="#fff1c4" opacity="0.81"/><circle cx="538" cy="188" r="1.2" fill="#fff1c4" opacity="0.40"/><circle cx="228" cy="77" r="0.8" fill="#fff1c4" opacity="0.53"/><circle cx="746" cy="36" r="1.1" fill="#fff1c4" opacity="0.65"/><circle cx="536" cy="236" r="1.3" fill="#fff1c4" opacity="0.76"/><circle cx="407" cy="174" r="0.6" fill="#fff1c4" opacity="0.33"/><circle cx="948" cy="274" r="0.7" fill="#fff1c4" opacity="0.39"/><circle cx="952" cy="97" r="1.0" fill="#fff1c4" opacity="0.65"/><circle cx="1082" cy="40" r="1.4" fill="#fff1c4" opacity="0.79"/><circle cx="492" cy="7" r="0.4" fill="#fff1c4" opacity="0.80"/><circle cx="636" cy="147" r="0.7" fill="#fff1c4" opacity="0.60"/><circle cx="940" cy="25" r="1.1" fill="#fff1c4" opacity="0.33"/><circle cx="569" cy="178" r="1.6" fill="#fff1c4" opacity="0.56"/><circle cx="597" cy="99" r="0.4" fill="#fff1c4" opacity="0.74"/><circle cx="537" cy="213" r="0.7" fill="#fff1c4" opacity="0.63"/><circle cx="445" cy="236" r="0.5" fill="#fff1c4" opacity="0.37"/><circle cx="807" cy="175" r="0.5" fill="#fff1c4" opacity="0.52"/><circle cx="483" cy="262" r="1.4" fill="#fff1c4" opacity="0.68"/><circle cx="526" cy="257" r="1.1" fill="#fff1c4" opacity="0.56"/><circle cx="394" cy="144" r="0.3" fill="#fff1c4" opacity="0.83"/><circle cx="386" cy="114" r="0.5" fill="#fff1c4" opacity="0.35"/><circle cx="954" cy="152" r="1.0" fill="#fff1c4" opacity="0.36"/><circle cx="716" cy="174" r="1.4" fill="#fff1c4" opacity="0.88"/><circle cx="766" cy="169" r="1.0" fill="#fff1c4" opacity="0.59"/><circle cx="121" cy="182" r="1.1" fill="#fff1c4" opacity="0.90"/><circle cx="909" cy="38" r="0.5" fill="#fff1c4" opacity="0.69"/><circle cx="1244" cy="96" r="1.5" fill="#fff1c4" opacity="0.53"/><circle cx="974" cy="183" r="0.4" fill="#fff1c4" opacity="0.47"/><circle cx="850" cy="138" r="1.1" fill="#fff1c4" opacity="0.44"/><circle cx="919" cy="88" r="0.4" fill="#fff1c4" opacity="0.63"/><circle cx="488" cy="51" r="1.4" fill="#fff1c4" opacity="0.86"/><circle cx="961" cy="1" r="0.9" fill="#fff1c4" opacity="0.81"/><circle cx="729" cy="196" r="1.1" fill="#fff1c4" opacity="0.30"/><circle cx="635" cy="138" r="0.5" fill="#fff1c4" opacity="0.78"/><circle cx="82" cy="24" r="1.6" fill="#fff1c4" opacity="0.67"/><circle cx="901" cy="234" r="1.5" fill="#fff1c4" opacity="0.89"/><circle cx="65" cy="47" r="1.1" fill="#fff1c4" opacity="0.54"/><circle cx="534" cy="149" r="0.4" fill="#fff1c4" opacity="0.34"/><circle cx="592" cy="76" r="0.8" fill="#fff1c4" opacity="0.74"/><circle cx="530" cy="95" r="1.1" fill="#fff1c4" opacity="0.52"/><circle cx="1248" cy="83" r="0.9" fill="#fff1c4" opacity="0.45"/><circle cx="876" cy="89" r="1.0" fill="#fff1c4" opacity="0.69"/><circle cx="4" cy="37" r="0.5" fill="#fff1c4" opacity="0.79"/><circle cx="174" cy="229" r="0.6" fill="#fff1c4" opacity="0.68"/><circle cx="1057" cy="207" r="1.4" fill="#fff1c4" opacity="0.36"/><circle cx="113" cy="208" r="0.6" fill="#fff1c4" opacity="0.37"/><circle cx="439" cy="27" r="1.4" fill="#fff1c4" opacity="0.68"/><circle cx="922" cy="162" r="1.3" fill="#fff1c4" opacity="0.72"/><circle cx="491" cy="214" r="0.6" fill="#fff1c4" opacity="0.42"/><circle cx="177" cy="175" r="0.3" fill="#fff1c4" opacity="0.64"/><circle cx="1236" cy="242" r="1.0" fill="#fff1c4" opacity="0.83"/><circle cx="72" cy="148" r="1.3" fill="#fff1c4" opacity="0.45"/><circle cx="1258" cy="39" r="1.4" fill="#fff1c4" opacity="0.58"/><circle cx="1187" cy="277" r="0.8" fill="#fff1c4" opacity="0.58"/><circle cx="558" cy="28" r="0.5" fill="#fff1c4" opacity="0.36"/><circle cx="113" cy="262" r="1.0" fill="#fff1c4" opacity="0.64"/><circle cx="296" cy="262" r="0.4" fill="#fff1c4" opacity="0.80"/><circle cx="348" cy="18" r="0.9" fill="#fff1c4" opacity="0.53"/><circle cx="179" cy="104" r="0.5" fill="#fff1c4" opacity="0.84"/><circle cx="741" cy="129" r="1.6" fill="#fff1c4" opacity="0.51"/><circle cx="729" cy="152" r="0.6" fill="#fff1c4" opacity="0.60"/><circle cx="1210" cy="84" r="0.9" fill="#fff1c4" opacity="0.54"/><circle cx="163" cy="66" r="1.1" fill="#fff1c4" opacity="0.31"/><circle cx="118" cy="208" r="0.5" fill="#fff1c4" opacity="0.43"/><circle cx="553" cy="219" r="1.1" fill="#fff1c4" opacity="0.66"/><circle cx="865" cy="106" r="1.3" fill="#fff1c4" opacity="0.85"/><circle cx="421" cy="199" r="0.4" fill="#fff1c4" opacity="0.38"/><circle cx="669" cy="191" r="0.4" fill="#fff1c4" opacity="0.85"/>
+<circle cx="1088.0" cy="150.0" r="200.0" fill="url(#lg)"/>
+<path d="M0 400V352Q40 342 80 350Q120 342 160 354Q200 337 240 357Q280 339 320 363Q360 331 400 352Q440 328 480 359Q520 337 560 349Q600 337 640 350Q680 330 720 360Q760 330 800 363Q840 338 880 350Q920 322 960 351Q1000 320 1040 363Q1080 326 1120 358Q1160 327 1200 353Q1240 337 1280 360V400Z" fill="#0b2423"/>
+<path d="M89.60000000000001 360C460.8 392.0 704.0 248.0 1038.0 244.0" fill="none" stroke="#b9a3ff" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="2.0 8.0" stroke-linecap="round"/>
+<circle cx="176.3" cy="364.5" r="10.0" fill="url(#sp)"/><circle cx="176.3" cy="364.5" r="3.3" fill="#7cf5d0"/><circle cx="260.9" cy="363.0" r="10.9" fill="url(#sp)"/><circle cx="260.9" cy="363.0" r="3.6" fill="#7cf5d0"/><circle cx="341.6" cy="356.6" r="11.9" fill="url(#sp)"/><circle cx="341.6" cy="356.6" r="4.0" fill="#7cf5d0"/><circle cx="419.4" cy="346.1" r="12.9" fill="url(#sp)"/><circle cx="419.4" cy="346.1" r="4.3" fill="#7cf5d0"/><circle cx="494.9" cy="332.7" r="13.9" fill="url(#sp)"/><circle cx="494.9" cy="332.7" r="4.6" fill="#7cf5d0"/><circle cx="568.8" cy="317.4" r="14.9" fill="url(#sp)"/><circle cx="568.8" cy="317.4" r="5.0" fill="#7cf5d0"/><circle cx="641.9" cy="301.3" r="15.9" fill="url(#sp)"/><circle cx="641.9" cy="301.3" r="5.3" fill="#7cf5d0"/><circle cx="714.9" cy="285.3" r="16.8" fill="url(#sp)"/><circle cx="714.9" cy="285.3" r="5.6" fill="#7cf5d0"/><circle cx="788.4" cy="270.6" r="17.8" fill="url(#sp)"/><circle cx="788.4" cy="270.6" r="5.9" fill="#7cf5d0"/><circle cx="863.3" cy="258.2" r="18.8" fill="url(#sp)"/><circle cx="863.3" cy="258.2" r="6.3" fill="#7cf5d0"/><circle cx="940.3" cy="249.1" r="19.8" fill="url(#sp)"/><circle cx="940.3" cy="249.1" r="6.6" fill="#7cf5d0"/>
+<g transform="translate(1088.0 120.0) scale(1.000)">
+  <path d="M0 -120V-22" stroke="#4b4278" stroke-width="2"/>
+  <path d="M-34 14Q-32 -20 0 -22Q32 -20 34 14Z" fill="#2a1f4e"/>
+  <circle cy="22" r="14" fill="#fff1c4"/>
 </g>
-<g transform="translate(89.60000000000001 107.84) scale(2.88)"><g>
+<g transform="translate(1088.0 240.0) scale(1.000)">
+  <circle cy="40" r="70" fill="url(#sp)"/>
+  <path d="M-24 0H24V10Q38 18 38 40V72Q38 86 24 86H-24Q-38 86 -38 72V40Q-38 18 -24 10Z" fill="#7cf5d0" fill-opacity=".08" stroke="#efeaff" stroke-opacity=".5" stroke-width="2.5"/>
+  <path d="M-28 -8H28V2H-28Z" fill="#2a1f4e"/>
+  <circle cx="-14" cy="70" r="7" fill="#7cf5d0"/><circle cx="6" cy="72" r="7" fill="#7cf5d0"/><circle cx="22" cy="64" r="6" fill="#7cf5d0"/><circle cx="-4" cy="56" r="6" fill="#7cf5d0"/><circle cx="-20" cy="52" r="5" fill="#7cf5d0"/>
+</g>
+<circle cx="968.0" cy="110.0" r="46.0" fill="url(#mg)"/>
+<g transform="translate(937.6 79.6) scale(0.950) rotate(-14 32 32)"><g>
   <g class="wing-l">
     <path d="M30.5 27.5C25 17 14 8.5 5.5 6.5 2.5 6 1.2 8.5 2.2 12 4.5 21.5 13 31 30.5 32.5Z" fill="#7c5cff"/>
     <path d="M30.5 35.5C20 35 9.5 39 9 47.5 8.7 55 17 57.5 23 53 27 50 29.5 44 30.5 39Z" fill="#5b3fe0"/>
@@ -52,11 +51,10 @@
   <circle cx="30.4" cy="19.8" r="0.9" fill="#ffc145"/>
   <circle cx="33.6" cy="19.8" r="0.9" fill="#ffc145"/>
 </g></g>
-<text x="331.52" y="188" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-2" fill="#f4f1ff">itermoth</text>
-<text x="335.52" y="227.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="500" fill="#c9c2f0">Iterator helpers today, exactly as the spec defines them.</text>
-<g transform="translate(335.52 261.6)">
-  <rect width="193.20000000000002" height="39.1" rx="19.55" fill="#ffffff" fill-opacity="0.08" stroke="#7c5cff" stroke-opacity="0.6"/>
-  <text x="16.099999999999998" y="26.45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18.86" fill="#f4f1ff"><tspan fill="#7c5cff">$</tspan> npm i itermoth</text>
+<text x="89.60000000000001" y="176" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif" font-size="100" font-style="italic" font-weight="400" fill="#f4f0ff">itermoth</text>
+<text x="91.60000000000001" y="217.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="500" fill="#c3bbe6">Iterator helpers today, exactly as the spec defines them.</text>
+<g transform="translate(91.60000000000001 247.3)">
+  <rect width="193.20000000000002" height="40.25" rx="20.125" fill="#ffffff" fill-opacity="0.07" stroke="#ffc857" stroke-opacity=".6"/>
+  <text x="17.25" y="26.909999999999997" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18.86" fill="#f4f0ff"><tspan fill="#7cf5d0">$</tspan> npm i itermoth</text>
 </g>
-<g transform="translate(561.52 281.15)"><circle cx="0" cy="0" r="8" fill="#ffc145"/><circle cx="30" cy="0" r="8" fill="#ffc145"/><circle cx="60" cy="0" r="8" fill="#ffc145"/><circle cx="90" cy="0" r="7" fill="none" stroke="#7c5cff" stroke-width="2" opacity="1.00"/><circle cx="120" cy="0" r="7" fill="none" stroke="#7c5cff" stroke-width="2" opacity="0.86"/><circle cx="150" cy="0" r="7" fill="none" stroke="#7c5cff" stroke-width="2" opacity="0.71"/><circle cx="180" cy="0" r="7" fill="none" stroke="#7c5cff" stroke-width="2" opacity="0.57"/><circle cx="210" cy="0" r="7" fill="none" stroke="#7c5cff" stroke-width="2" opacity="0.43"/></g>
 </svg>

@@ -1,31 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="t">
 <title id="t">itermoth: Iterator helpers today, exactly as the spec defines them.</title>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#fbf9ff"/>
-    <stop offset="1" stop-color="#f1ecff"/>
-  </linearGradient>
-  <radialGradient id="g1" cx="0.18" cy="0.5" r="0.45">
-    <stop offset="0" stop-color="#c7b8ff" stop-opacity="0.6"/>
-    <stop offset="1" stop-color="#c7b8ff" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="g2" cx="0.9" cy="0.1" r="0.5">
-    <stop offset="0" stop-color="#ffe2a6" stop-opacity="0.5"/>
-    <stop offset="1" stop-color="#ffe2a6" stop-opacity="0"/>
-  </radialGradient>
-  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1.2" fill="#1c1838" opacity="0.08"/>
-  </pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6ea"/><stop offset="1" stop-color="#efe4ff"/></linearGradient>
+  <radialGradient id="lg"><stop offset="0" stop-color="#e9a02a" stop-opacity="0.6"/><stop offset=".4" stop-color="#e9a02a" stop-opacity="0.25"/><stop offset="1" stop-color="#e9a02a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sp"><stop offset="0" stop-color="#14a386" stop-opacity=".5"/><stop offset="1" stop-color="#14a386" stop-opacity="0"/></radialGradient>
+  <radialGradient id="mg"><stop offset="0" stop-color="#6b4fd8" stop-opacity=".45"/><stop offset="1" stop-color="#6b4fd8" stop-opacity="0"/></radialGradient>
 </defs>
 <rect width="1280" height="400" fill="url(#bg)"/>
-<rect width="1280" height="400" fill="url(#dots)"/>
-<rect width="1280" height="400" fill="url(#g1)"/>
-<rect width="1280" height="400" fill="url(#g2)"/>
-<g fill="none" stroke="#c7b8ff" stroke-opacity="0.5" stroke-width="1.5">
-  <circle cx="181.76" cy="200" r="114.27839999999999"/>
-  <circle cx="181.76" cy="200" r="143.7696" stroke-dasharray="4 10"/>
+
+<circle cx="1088.0" cy="150.0" r="200.0" fill="url(#lg)"/>
+<path d="M0 400V352Q40 332 80 356Q120 335 160 357Q200 340 240 357Q280 322 320 356Q360 335 400 355Q440 332 480 361Q520 330 560 359Q600 336 640 351Q680 324 720 352Q760 330 800 354Q840 334 880 350Q920 334 960 357Q1000 330 1040 362Q1080 339 1120 360Q1160 328 1200 358Q1240 326 1280 349V400Z" fill="#8db596"/>
+<path d="M89.60000000000001 360C460.8 392.0 704.0 248.0 1038.0 244.0" fill="none" stroke="#6b4fd8" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="2.0 8.0" stroke-linecap="round"/>
+<circle cx="176.3" cy="364.5" r="10.0" fill="url(#sp)"/><circle cx="176.3" cy="364.5" r="3.3" fill="#14a386"/><circle cx="260.9" cy="363.0" r="10.9" fill="url(#sp)"/><circle cx="260.9" cy="363.0" r="3.6" fill="#14a386"/><circle cx="341.6" cy="356.6" r="11.9" fill="url(#sp)"/><circle cx="341.6" cy="356.6" r="4.0" fill="#14a386"/><circle cx="419.4" cy="346.1" r="12.9" fill="url(#sp)"/><circle cx="419.4" cy="346.1" r="4.3" fill="#14a386"/><circle cx="494.9" cy="332.7" r="13.9" fill="url(#sp)"/><circle cx="494.9" cy="332.7" r="4.6" fill="#14a386"/><circle cx="568.8" cy="317.4" r="14.9" fill="url(#sp)"/><circle cx="568.8" cy="317.4" r="5.0" fill="#14a386"/><circle cx="641.9" cy="301.3" r="15.9" fill="url(#sp)"/><circle cx="641.9" cy="301.3" r="5.3" fill="#14a386"/><circle cx="714.9" cy="285.3" r="16.8" fill="url(#sp)"/><circle cx="714.9" cy="285.3" r="5.6" fill="#14a386"/><circle cx="788.4" cy="270.6" r="17.8" fill="url(#sp)"/><circle cx="788.4" cy="270.6" r="5.9" fill="#14a386"/><circle cx="863.3" cy="258.2" r="18.8" fill="url(#sp)"/><circle cx="863.3" cy="258.2" r="6.3" fill="#14a386"/><circle cx="940.3" cy="249.1" r="19.8" fill="url(#sp)"/><circle cx="940.3" cy="249.1" r="6.6" fill="#14a386"/>
+<g transform="translate(1088.0 120.0) scale(1.000)">
+  <path d="M0 -120V-22" stroke="#8b7fae" stroke-width="2"/>
+  <path d="M-34 14Q-32 -20 0 -22Q32 -20 34 14Z" fill="#4a3a7a"/>
+  <circle cy="22" r="14" fill="#fff3cf"/>
 </g>
-<g transform="translate(89.60000000000001 107.84) scale(2.88)"><g>
+<g transform="translate(1088.0 240.0) scale(1.000)">
+  <circle cy="40" r="70" fill="url(#sp)"/>
+  <path d="M-24 0H24V10Q38 18 38 40V72Q38 86 24 86H-24Q-38 86 -38 72V40Q-38 18 -24 10Z" fill="#14a386" fill-opacity=".08" stroke="#22163a" stroke-opacity=".5" stroke-width="2.5"/>
+  <path d="M-28 -8H28V2H-28Z" fill="#4a3a7a"/>
+  <circle cx="-14" cy="70" r="7" fill="#14a386"/><circle cx="6" cy="72" r="7" fill="#14a386"/><circle cx="22" cy="64" r="6" fill="#14a386"/><circle cx="-4" cy="56" r="6" fill="#14a386"/><circle cx="-20" cy="52" r="5" fill="#14a386"/>
+</g>
+<circle cx="968.0" cy="110.0" r="46.0" fill="url(#mg)"/>
+<g transform="translate(937.6 79.6) scale(0.950) rotate(-14 32 32)"><g>
   <g class="wing-l">
     <path d="M30.5 27.5C25 17 14 8.5 5.5 6.5 2.5 6 1.2 8.5 2.2 12 4.5 21.5 13 31 30.5 32.5Z" fill="#7c5cff"/>
     <path d="M30.5 35.5C20 35 9.5 39 9 47.5 8.7 55 17 57.5 23 53 27 50 29.5 44 30.5 39Z" fill="#5b3fe0"/>
@@ -52,11 +51,10 @@
   <circle cx="30.4" cy="19.8" r="0.9" fill="#ffc145"/>
   <circle cx="33.6" cy="19.8" r="0.9" fill="#ffc145"/>
 </g></g>
-<text x="331.52" y="188" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-2" fill="#1c1838">itermoth</text>
-<text x="335.52" y="227.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="500" fill="#4a4470">Iterator helpers today, exactly as the spec defines them.</text>
-<g transform="translate(335.52 261.6)">
-  <rect width="193.20000000000002" height="39.1" rx="19.55" fill="#1c1838" fill-opacity="0.06" stroke="#c7b8ff" stroke-opacity="0.6"/>
-  <text x="16.099999999999998" y="26.45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18.86" fill="#1c1838"><tspan fill="#7c5cff">$</tspan> npm i itermoth</text>
+<text x="89.60000000000001" y="176" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif" font-size="100" font-style="italic" font-weight="400" fill="#22163a">itermoth</text>
+<text x="91.60000000000001" y="217.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="500" fill="#5a4f78">Iterator helpers today, exactly as the spec defines them.</text>
+<g transform="translate(91.60000000000001 247.3)">
+  <rect width="193.20000000000002" height="40.25" rx="20.125" fill="#22163a" fill-opacity="0.05" stroke="#e9a02a" stroke-opacity=".6"/>
+  <text x="17.25" y="26.909999999999997" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18.86" fill="#22163a"><tspan fill="#14a386">$</tspan> npm i itermoth</text>
 </g>
-<g transform="translate(561.52 281.15)"><circle cx="0" cy="0" r="8" fill="#ffc145"/><circle cx="30" cy="0" r="8" fill="#ffc145"/><circle cx="60" cy="0" r="8" fill="#ffc145"/><circle cx="90" cy="0" r="7" fill="none" stroke="#c7b8ff" stroke-width="2" opacity="1.00"/><circle cx="120" cy="0" r="7" fill="none" stroke="#c7b8ff" stroke-width="2" opacity="0.86"/><circle cx="150" cy="0" r="7" fill="none" stroke="#c7b8ff" stroke-width="2" opacity="0.71"/><circle cx="180" cy="0" r="7" fill="none" stroke="#c7b8ff" stroke-width="2" opacity="0.57"/><circle cx="210" cy="0" r="7" fill="none" stroke="#c7b8ff" stroke-width="2" opacity="0.43"/></g>
 </svg>
