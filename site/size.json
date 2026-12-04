@@ -1,0 +1,18 @@
+{
+  "itermoth": {
+    "min": 8813,
+    "gzip": 2569
+  },
+  "core-js-pure": {
+    "version": "3.51.0",
+    "files": 228,
+    "min": 76085,
+    "gzip": 18419
+  },
+  "es-iterator-helpers": {
+    "version": "1.4.0",
+    "files": 180,
+    "min": 89047,
+    "gzip": 22640
+  }
+}
