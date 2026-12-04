@@ -54,7 +54,7 @@
   },
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node scripts/build.mjs && node --test test/*.test.js",
+    "test": "node scripts/build.mjs && node scripts/test.mjs",
     "coverage": "node scripts/build.mjs && node --test --experimental-test-coverage --test-coverage-exclude=\"dist/**\" --test-coverage-exclude=\"test/**\" test/*.test.js",
     "bench": "node bench/run.mjs",
     "size": "node scripts/size.mjs",
