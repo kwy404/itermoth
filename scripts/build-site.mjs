@@ -46,39 +46,40 @@ function icon(name) {
 const mothSvg = `<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">${moth()}</svg>`;
 const art = await import(pathToFileURL(root + 'site/art.js').href);
 
-// Two palettes. Light is the default; dark applies under the same switches
-// Monsoon reads, so the theme toggle (data-theme on <html>) moves every color.
+// Two palettes: night (dark) and dawn (light). Light is the default; dark
+// applies under the same switches Monsoon reads, so the theme toggle
+// (data-theme on <html>) moves every color. --g-* feed the SVG drawings.
 const LIGHT = {
   'color-scheme': 'light',
-  page: '#fbfaff', band: '#f3effd', 'band-2': '#fff6e8', header: 'rgba(251,250,255,.78)',
-  card: 'rgba(255,255,255,.72)', 'card-solid': '#ffffff', 'card-border': 'rgba(70,50,160,.13)', well: '#f0ecfb',
-  fg: '#3b3560', 'fg-strong': '#17132e', 'fg-muted': '#5f5884',
-  accent: '#6747f0', 'accent-2': '#d9478f', ok: '#0f9b62',
-  'glow-1': 'rgba(124,92,255,.42)', 'glow-2': 'rgba(255,176,59,.40)', 'glow-3': 'rgba(255,110,180,.30)', 'glow-4': 'rgba(60,190,255,.30)',
-  beam: 'rgba(255,200,120,.55)', gridline: 'rgba(70,50,160,.07)', 'grain-op': '.05', 'grain-blend': 'multiply',
-  'shadow-c': 'rgba(45,28,120,.28)',
-  'code-bg': '#ffffff', 'code-bar': '#f5f2fe', 'code-fg': '#2a2350', 'code-ln': '#a49cc8', 'code-border': 'rgba(70,50,160,.14)',
-  'tk-k': '#c0237d', 'tk-s': '#a35a00', 'tk-n': '#0a7aa3', 'tk-c': '#857eaa', 'tk-f': '#5a3be0', 'tk-t': '#0d8a5f', 'tk-p': '#5a5480', 'tk-v': '#2a2350',
-  'bar-native': '#a9a2c9', 'bar-alt': '#d8d3ec',
-  'a-wing-1': '#7c5cff', 'a-wing-2': '#b49bff', 'a-wing-3': '#ff86c0', 'a-wing-hi': '#f1ecff', 'a-wing-edge': '#5b3fe0',
-  'a-ink': '#2a2156', 'a-body-1': '#4a3d8f', 'a-gold': '#f5a524', 'a-gold-hi': '#ffd77e', 'a-blush': '#ff7fae',
-  'a-shadow': '#3a2f74', 'a-line': '#c3bae6', 'a-muted': '#6b6390', 'a-fg': '#2a2156',
+  page: '#fff8ee', 'sky-1': '#fff6ea', 'sky-2': '#f1e7ff', 'sky-3': '#ffe9d2', band: 'rgba(241,231,255,.55)', header: 'rgba(255,248,238,.74)', 'foot-bg': '#efe6fb',
+  card: 'rgba(255,253,248,.7)', 'card-solid': '#fffdf8', 'card-border': 'rgba(80,50,140,.15)', well: '#f3ecfb',
+  fg: '#3d3358', 'fg-strong': '#22163a', 'fg-muted': '#695e85',
+  accent: '#6b4fd8', 'accent-2': '#c77700', ok: '#0f8f74', 'on-lamp': '#2a1600', 'lamp-btn': '#f2a93b', 'lamp-btn-2': '#ffd27a',
+  'glow-1': 'rgba(107,79,216,.22)', 'glow-2': 'rgba(242,169,59,.30)', 'star-op': '0', 'fly': '#e09a1a',
+  'shadow-c': 'rgba(70,40,120,.22)',
+  'code-bg': '#fffdf8', 'code-bar': '#f7f0e6', 'code-fg': '#2a2042', 'code-ln': '#b0a6c6', 'code-border': 'rgba(80,50,140,.15)',
+  'tk-k': '#c93d86', 'tk-s': '#a35c00', 'tk-n': '#0d7f67', 'tk-c': '#8a81a5', 'tk-f': '#5f43d0', 'tk-t': '#0d7f67', 'tk-p': '#5d5478', 'tk-v': '#2a2042',
+  'bar-native': '#b3a9d2', 'bar-alt': '#e2d9ef', 'a-gold': '#c77700',
+  'g-spore': '#14a386', 'g-moon': '#ffc76b', 'g-leaf-far': '#e4dbf2', 'g-leaf': '#5e8a6c', 'g-leaf2': '#8db596', 'g-stem': '#6f9a7b',
+  'g-core': '#fff3cf', 'g-lamp': '#e9a02a', 'g-moth': '#6b4fd8', 'g-moth2': '#a48cf0', 'g-pollen': '#c93d86', 'g-body': '#3b2b6b',
+  'g-shade': '#4a3a7a', 'g-shade2': '#6b5aa0', 'g-cord': '#8b7fae', 'g-line': '#b7acd2', 'g-muted': '#776c94', 'g-ink': '#22163a',
+  'g-on-spore': '#ffffff', 'g-glass': 'rgba(34,22,58,.4)',
 };
 const DARK = {
   'color-scheme': 'dark',
-  page: '#0b0918', band: '#110e23', 'band-2': '#160f24', header: 'rgba(11,9,24,.72)',
-  card: 'rgba(30,25,60,.55)', 'card-solid': '#181430', 'card-border': 'rgba(190,170,255,.14)', well: '#221c42',
-  fg: '#cfc9ee', 'fg-strong': '#f6f4ff', 'fg-muted': '#a69fcb',
-  accent: '#a08aff', 'accent-2': '#ff7ac6', ok: '#3ddc97',
-  'glow-1': 'rgba(124,92,255,.55)', 'glow-2': 'rgba(255,170,60,.28)', 'glow-3': 'rgba(255,90,170,.32)', 'glow-4': 'rgba(50,180,255,.30)',
-  beam: 'rgba(160,138,255,.45)', gridline: 'rgba(200,190,255,.06)', 'grain-op': '.10', 'grain-blend': 'overlay',
+  page: '#0a0816', 'sky-1': '#07060f', 'sky-2': '#140c2b', 'sky-3': '#1d1033', band: 'rgba(20,12,43,.55)', header: 'rgba(8,6,18,.66)', 'foot-bg': '#05040c',
+  card: 'rgba(22,16,48,.58)', 'card-solid': '#120d26', 'card-border': 'rgba(185,163,255,.16)', well: '#1b1438',
+  fg: '#cdc6e8', 'fg-strong': '#f4f0ff', 'fg-muted': '#a39bc7',
+  accent: '#b9a3ff', 'accent-2': '#ffc857', ok: '#7cf5d0', 'on-lamp': '#2a1600', 'lamp-btn': '#ffc857', 'lamp-btn-2': '#fff1c4',
+  'glow-1': 'rgba(124,92,255,.30)', 'glow-2': 'rgba(255,200,87,.22)', 'star-op': '1', 'fly': '#d9ff8a',
   'shadow-c': 'rgba(0,0,0,.6)',
-  'code-bg': '#0f0c22', 'code-bar': '#171331', 'code-fg': '#ebe7ff', 'code-ln': '#5f578c', 'code-border': 'rgba(190,170,255,.14)',
-  'tk-k': '#ff8fd2', 'tk-s': '#ffd479', 'tk-n': '#8fe3ff', 'tk-c': '#8d86b5', 'tk-f': '#b9a5ff', 'tk-t': '#7ef0c1', 'tk-p': '#c9c3ec', 'tk-v': '#f1eeff',
-  'bar-native': '#6d6696', 'bar-alt': '#3a3361',
-  'a-wing-1': '#8b6cff', 'a-wing-2': '#6243f0', 'a-wing-3': '#ff6fb5', 'a-wing-hi': '#d9ceff', 'a-wing-edge': '#c9b8ff',
-  'a-ink': '#140f2e', 'a-body-1': '#3a2f74', 'a-gold': '#ffc145', 'a-gold-hi': '#ffe39a', 'a-blush': '#ff7fae',
-  'a-shadow': '#000000', 'a-line': '#4f4783', 'a-muted': '#a49cc8', 'a-fg': '#ece8ff',
+  'code-bg': '#0b0a1a', 'code-bar': '#120f26', 'code-fg': '#ebe6ff', 'code-ln': '#5a5385', 'code-border': 'rgba(185,163,255,.14)',
+  'tk-k': '#ff7ad9', 'tk-s': '#ffc857', 'tk-n': '#7cf5d0', 'tk-c': '#7d76a6', 'tk-f': '#b9a3ff', 'tk-t': '#7cf5d0', 'tk-p': '#c9c2ea', 'tk-v': '#efeaff',
+  'bar-native': '#5d5788', 'bar-alt': '#2e2852', 'a-gold': '#ffc857',
+  'g-spore': '#7cf5d0', 'g-moon': '#fff1c4', 'g-leaf-far': '#101a30', 'g-leaf': '#0b2423', 'g-leaf2': '#1d5a4a', 'g-stem': '#2f6b58',
+  'g-core': '#fff1c4', 'g-lamp': '#ffc857', 'g-moth': '#b9a3ff', 'g-moth2': '#7c5cff', 'g-pollen': '#ff7ad9', 'g-body': '#2a1f4e',
+  'g-shade': '#2a1f4e', 'g-shade2': '#3c2d6b', 'g-cord': '#4b4278', 'g-line': '#4b4278', 'g-muted': '#8c85b4', 'g-ink': '#efeaff',
+  'g-on-spore': '#062a20', 'g-glass': 'rgba(239,234,255,.5)',
 };
 const vars = (/** @type {Record<string, string>} */ p) =>
   Object.entries(p).map(([k, v]) => (k === 'color-scheme' ? `color-scheme: ${v};` : `--${k}: ${v};`)).join(' ');
@@ -94,21 +95,6 @@ ${DARK_ON.map((s) => `${s} .i-moon`).join(', ')} { display: none; }`;
 /** Highlighted code with one span per line, for line numbers. @param {string} code */
 const lined = (code) => highlight(code).split('\n').map((l) => `<span class="ln">${l}</span>`).join('\n');
 
-const HERO_CODE = `import { map, filter, take } from 'itermoth';
-
-function* naturals() {
-  for (let n = 0; ; n++) yield n;
-}
-
-const oddSquares = take(
-  filter(
-    map(naturals(), (x) => x * x),
-    (x) => x % 2,
-  ),
-  5,
-);
-
-for (const v of oddSquares) show(v);`;
 const HOWTO = [
   'npm i itermoth',
   `import { map, take, toArray } from 'itermoth';
@@ -285,7 +271,9 @@ const T = JSON.parse(document.getElementById('i18n-data').textContent);
 setupSite(window.V, itermoth.spec, T, highlight);
 window.V.start();
 ${read('site/effects.js').replace(/^export function /m, 'function ')}
-setupEffects(itermoth, document.documentElement.lang);
+${read('site/garden.js').replace(/^export function /m, 'function ')}
+setupEffects(document.documentElement.lang);
+setupGarden(itermoth);
 window.itermoth = itermoth;`;
 
 /** Comparison table rows. Every fact here was checked by installing the packages (see README). @param {(k: string) => string} t */
@@ -407,14 +395,15 @@ for (const L of LANGS) {
     themeicons,
     version: pkg.version,
     mothsmall: mothSvg,
-    mothhero: art.mothHero('mh'),
-    herocode: lined(HERO_CODE),
+    mothglow: art.mothGlow('mh'),
+    backdrop: art.gardenBackdrop('gb'),
+    lampart: art.lamp('lp'),
     artempty: art.artEmpty('em'),
     arttape: art.artTape('tp'),
     artclose: art.artClose('cl'),
     artswitch: art.artSwitch('sw'),
     artscale: art.artScale('sc'),
-    artlamp: art.artLamp('lp'),
+    artlamp: art.artLamp('cj'),
     dots: Array.from({ length: 100 }, (_, i) => `<i style="--d:${(i * 37) % 100}"></i>`).join(''),
     typescode: highlight(TYPES_CODE),
     installcode: highlight(INSTALL_CODE),
@@ -458,26 +447,33 @@ writeFileSync(
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(t404('404.title'))} | itermoth</title>
 <meta name="robots" content="noindex">
-<script>try { var t = String(localStorage.getItem('voodoo:theme') || '').replace(/"/g, ''); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
+<meta name="color-scheme" content="light dark">
+<script>(function () { var h = document.documentElement, t = ''; try { t = String(localStorage.getItem('voodoo:theme') || '').replace(/"/g, ''); } catch (e) {} if (t === 'dark' || t === 'light') h.setAttribute('data-theme', t); else t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; document.querySelector('meta[name="color-scheme"]').setAttribute('content', 'only ' + t); h.style.colorScheme = 'only ' + t; })();</script>
 <link rel="icon" href="/itermoth/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Hanken+Grotesk:wght@400..700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/monsooncss@${MONSOON}/dist/monsoon.min.css">
 <style>
 ${palette}
 :root { --seed: #7c5cff; }
-body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--page); color: var(--fg); font-family: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif; overflow: hidden; }
-.glow { position: fixed; inset: -30%; z-index: -1; background: radial-gradient(circle at 30% 40%, var(--glow-1), transparent 45%), radial-gradient(circle at 70% 60%, var(--glow-2), transparent 45%); filter: blur(60px); }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; color: var(--fg); font-family: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif; overflow: hidden; background: radial-gradient(60% 50% at 70% 20%, var(--glow-2), transparent 70%), radial-gradient(50% 50% at 20% 90%, var(--glow-1), transparent 70%), linear-gradient(180deg, var(--sky-1), var(--sky-2)); }
 main { text-align: center; padding: 32px; max-width: 560px; }
-.art { width: min(380px, 90vw); height: auto; }
-h1 { color: var(--fg-strong); font-size: clamp(2rem, 6vw, 3rem); letter-spacing: -0.03em; margin: 12px 0 8px; }
+.art { width: min(380px, 90vw); height: auto; overflow: visible; }
+h1 { color: var(--fg-strong); font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(2.2rem, 6vw, 3.4rem); letter-spacing: -0.02em; line-height: 1.05; margin: 12px 0 10px; }
 p { color: var(--fg-muted); }
-a.home { display: inline-flex; margin-top: 18px; padding: 14px 22px; border-radius: 14px; color: #fff; text-decoration: none; font-weight: 650; background: linear-gradient(135deg, var(--accent), var(--accent-2)); }
-.art-bob { animation: bob 5s ease-in-out infinite; transform-box: fill-box; }
-@keyframes bob { 50% { transform: translateY(-10px) rotate(4deg); } }
-@media (prefers-reduced-motion: reduce) { .art-bob { animation: none; } }
+a.home { display: inline-flex; margin-top: 18px; padding: 15px 26px; border-radius: 99px; color: var(--on-lamp); text-decoration: none; font-weight: 650; background: radial-gradient(120% 140% at 30% 20%, var(--lamp-btn-2), var(--lamp-btn) 60%); box-shadow: 0 10px 40px -8px var(--g-lamp); }
+a.home:focus-visible { outline: 2px solid var(--g-lamp); outline-offset: 3px; }
+.g-bob { animation: bob 5s ease-in-out infinite; transform-box: fill-box; }
+@keyframes bob { 50% { transform: translate(-6px, -8px) rotate(6deg); } }
+@media (prefers-reduced-motion: reduce) { .g-bob { animation: none; } }
+:root { color-scheme: only light !important; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: only dark !important; } }
+:root[data-theme="light"], :root.light { color-scheme: only light !important; }
+:root[data-theme="dark"], :root.dark { color-scheme: only dark !important; }
 </style>
 </head>
 <body>
-<div class="glow" aria-hidden="true"></div>
 <main>
 ${art.art404('nf')}
 <h1>${esc(t404('404.title'))}</h1>
