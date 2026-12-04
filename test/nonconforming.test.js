@@ -19,8 +19,22 @@ test('a native map that skips the close is not used', { skip: hasNative ? false 
     const h = M.map([1, 2], (/** @type {number} */ x) => x + 1);
     assert.notEqual(Object.getPrototypeOf(h), nativeHelperProto, 'spec code in use');
     assert.deepEqual(M.toArray(h), [2, 3]);
+    // Natives that conform keep being used; on engines whose filter predates
+    // the close on bad argument change too (Node 22), the spec code is right.
+    let filterCloses = false;
+    const probe = { next: () => ({ done: true, value: undefined }), return: () => ((filterCloses = true), {}) };
+    try {
+      Reflect.apply(Iterator.prototype.filter, probe, [1]);
+    } catch {
+      // TypeError is expected; only the return() call matters here.
+    }
     const filtered = M.filter([1, 2], () => true);
-    assert.equal(Object.getPrototypeOf(filtered), nativeHelperProto, 'conforming natives still used');
+    if (filterCloses) {
+      assert.equal(Object.getPrototypeOf(filtered), nativeHelperProto, 'conforming natives still used');
+    } else {
+      assert.notEqual(Object.getPrototypeOf(filtered), nativeHelperProto, 'nonconforming filter bypassed');
+    }
+    assert.deepEqual(M.toArray(filtered), [1, 2]);
   } finally {
     Iterator.prototype.map = realMap;
   }
